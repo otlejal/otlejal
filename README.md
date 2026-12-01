@@ -1,17 +1,15 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/banner-en-mobile-dark.svg">
+    <source media="(max-width: 480px)" srcset="assets/banner-en-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg">
     <img src="assets/banner-en-light.svg" width="100%" alt="Artur Shatravka — Full-cycle IT Specialist, Co-founder of TECHNOTRONIKA. Kaliningrad, UTC+3.">
   </picture>
 </p>
 
-<img src="assets/avatar.png" width="148" align="right" alt="Artur Shatravka">
-
 Hi, I'm Artur Shatravka — a full-cycle IT specialist from Kaliningrad. For ten years I've been building and running the technical side of businesses: infrastructure, code, security, and the processes around them.
 
 I'm a co-founder of **TECHNOTRONIKA**, where we make the future. I hold a degree in Information Security of Automated Systems and teach IT at a college.
-
-<br clear="all">
 
 ## What I do
 
@@ -57,6 +55,8 @@ All public on GitHub.
 
 <p align="center">
   <picture>
+    <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/banner-ru-mobile-dark.svg">
+    <source media="(max-width: 480px)" srcset="assets/banner-ru-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ru-dark.svg">
     <img src="assets/banner-ru-light.svg" width="100%" alt="Артур Шатравка — ИТ-специалист полного цикла, сооснователь TECHNOTRONIKA. Калининград, МСК+1.">
   </picture>

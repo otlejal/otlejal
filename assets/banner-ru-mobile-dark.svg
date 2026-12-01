@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330" role="img" aria-labelledby="title desc">
+  <title id="title">Артур Шатравка — ИТ-специалист полного цикла</title>
+  <desc id="desc">Калининград, МСК+1. ИТ-специалист полного цикла, сооснователь TECHNOTRONIKA.</desc>
+  <style>
+    .rule { stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw 1.4s cubic-bezier(.2,.7,.2,1) .15s forwards, glow 4.5s ease-in-out 1.6s infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .rule { animation: none; stroke-dashoffset: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06070A"/>
+      <stop offset=".6" stop-color="#080B14"/>
+      <stop offset="1" stop-color="#0C1220"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9FB0FF" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#9FB0FF"/>
+      <stop offset=".8" stop-color="#9FB0FF"/>
+      <stop offset="1" stop-color="#9FB0FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect width="420" height="330" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="420" height="330" fill="url(#bg)"/>
+    <circle cx="400" cy="10" r="120" fill="#9FB0FF" opacity=".06"/>
+    <circle cx="20" cy="320" r="120" fill="#9FB0FF" opacity=".05"/>
+  </g>
+
+  <text x="210" y="54" text-anchor="middle" fill="#9FB0FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">КАЛИНИНГРАД · МСК+1</text>
+  <text x="210" y="122" text-anchor="middle" fill="#F4F3EE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-1">Артур Шатравка</text>
+  <text x="210" y="162" text-anchor="middle" fill="#C3C9D3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="17" font-weight="500">ИТ-специалист полного цикла</text>
+  <text x="210" y="186" text-anchor="middle" fill="#C3C9D3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="17" font-weight="500">Сооснователь TECHNOTRONIKA</text>
+  <line class="rule" x1="130" y1="212" x2="290" y2="212" stroke="url(#rule)" stroke-width="2" stroke-linecap="round"/>
+  <text x="210" y="254" text-anchor="middle" fill="#8A92A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" letter-spacing=".2">инфраструктура · разработка · безопасность</text>
+  <text x="210" y="274" text-anchor="middle" fill="#8A92A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" letter-spacing=".2">процессы · ИИ-агенты</text>
+</svg>
